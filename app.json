@@ -24,13 +24,28 @@
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "redirectUri": "https://auth.expo.io/@ombandre/ai-travel-planner-app"
     },
     "plugins": [
       "expo-router"
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "abca64a0-fd20-41b1-8a2a-15ceeb539c67"
+      }
+    },
+    "owner": "ombandre"
   }
 }
